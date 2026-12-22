@@ -16,7 +16,7 @@
 set -euo pipefail
 
 GAMES_DIR=${GAMES_DIR:-$HOME/Games}
-RCLONE_DEST=${RCLONE_DEST:-dropbox:5-personal/Games/GameSaves/RetroArch}
+RCLONE_DEST=${RCLONE_DEST:-dropbox:5-personal/games/GameSaves/RetroArch}
 KEEP_DAYS=${KEEP_DAYS:-90}
 STAMP=$(date +%Y-%m-%d_%H%M%S)
 
